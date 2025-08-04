@@ -1,0 +1,8 @@
+{
+	"image_name":"glygen/clustalw",
+	"container_name":"running_clustalw",
+	"data_dir":"/data/shared/glygen/"
+}
+
+
+
